@@ -4,8 +4,8 @@ QzQueryTools is a free, open source query and reporting tool. Used to facilitate
 
 # Contents
 1. [Configuration](#configuration)
-    1. [Query](./query.md)
-    2. [Connection](./connection.md)
+    1. [Query](./Query)
+    2. [Connection](./Connection)
 
 2. [Installation](#installation)
 3. [Configuration](#configuration)
