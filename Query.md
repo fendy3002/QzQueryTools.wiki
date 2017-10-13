@@ -43,7 +43,7 @@ The head section consist of following parameters:
 
 - params
 
-  Key value parameters that will be used in query. See [[query params|Query-Params]] for more info.
+  JSON object. Key-value parameters that will be used in query. See [[query params|Query-Params]] for more info.
 
 - layout
   Result layout presented in JSON format. See [[query layout|Query-Layout]] for more info.
@@ -80,4 +80,8 @@ The Q tag attributes are:
 
   Index and order which query will be displayed in top-to-bottom format. The value will also be used in [[query layout|Query-Layout]].
 
-The parameter `name` defined in head will be used in query as `@name`. The line `-- <2:employee by id>` will be used as query label.
+- label
+
+  Query label, will be used as table title, or as caption in several [[query layout|Query-Layout]] model.
+
+The parameter `name` defined in head will be used in sql query as `@name` parameter.
