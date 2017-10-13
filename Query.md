@@ -74,6 +74,10 @@ SELECT @name as `col3`, @newName as `newName`;
 </Q>
 ```
 
+The Q tag attributes are:
 
+- i
+
+  Index and order which query will be displayed in top-to-bottom format. The value will also be used in [[Layout|Query/Layout]].
 
 The parameter `name` defined in head will be used in query as `@name`. The line `-- <2:employee by id>` will be used as query label.
