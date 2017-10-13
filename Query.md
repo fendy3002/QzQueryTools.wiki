@@ -1,4 +1,4 @@
-# [Wiki](../)/Query
+# [[Wiki|Home]]/Query
 
 Query are configuration file consist of sql queries and other information needed to be executed. The files are located at folder `./config/queries`. 
 
@@ -43,10 +43,10 @@ The head section consist of following parameters:
 
 - params
 
-  Key value parameters that will be used in query. See [query params](./Query/Params) for more info.
+  Key value parameters that will be used in query. See [[query params|Query-Params]] for more info.
 
 - layout
-  Result layout presented in JSON format. See [query layout](./Query/Layout) for more info.
+  Result layout presented in JSON format. See [[query layout|Query-Layout]] for more info.
 
 - availableTo
 
@@ -78,6 +78,6 @@ The Q tag attributes are:
 
 - i
 
-  Index and order which query will be displayed in top-to-bottom format. The value will also be used in [[Layout|Query/Layout]].
+  Index and order which query will be displayed in top-to-bottom format. The value will also be used in [[query layout|Query-Layout]].
 
 The parameter `name` defined in head will be used in query as `@name`. The line `-- <2:employee by id>` will be used as query label.
