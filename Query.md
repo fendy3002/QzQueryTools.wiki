@@ -52,6 +52,10 @@ The head section consist of following parameters:
 
   Array of strings. Limit the query availability to specific drivers. Currently limited to mysql.
 
+- canWatch
+  
+	Set whether the query can be watched periodically or not.
+
 <a name="file_queries"></a>
 
 ### Query file > Queries

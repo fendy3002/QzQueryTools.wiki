@@ -9,3 +9,4 @@ QzQueryTools is a free, open source query and reporting tool. Used to facilitate
     1. [[App Config|AppConfig]]
     2. [[Connection|Connection]]
     3. [[Query|Query]]
+3. [[Execute query|QueryScreen]]
