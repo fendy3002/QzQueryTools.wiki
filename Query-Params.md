@@ -20,7 +20,7 @@ The value can be either JSON object, number or string (number or string doesn't 
 
 <a name="default_function"></a>
 
-## Dynamic default Value - function
+## Dynamic default value - function
 
 To assign dynamic default value, the `default` field need to be set as JSON object. Currently the only dynamic default value supported is `function` type, where the value will be the return value from defined function.
 
