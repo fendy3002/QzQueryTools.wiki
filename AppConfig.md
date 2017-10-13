@@ -10,7 +10,7 @@ The configuration parameters are:
 
 - key
   
-  App key used for password # [[encryption|Connection#encryption]]. Can be automatically generated during encryption.
+  App key used for password [[encryption|Connection#encryption]]. Can be automatically generated during encryption.
 
 - lockConnection
 
