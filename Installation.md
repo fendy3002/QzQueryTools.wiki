@@ -1,4 +1,4 @@
-# [Wiki](../)/Installation
+# [[Wiki|Home]]/Installation
 
 You will need to have [node js](https://nodejs.org/) installed. Currently the system can only handle `MySql` queries so you will need mysql server running to use.
 

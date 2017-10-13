@@ -1,4 +1,4 @@
-# [Wiki](../)/Connection
+# [[Wiki|Home]]/Connection
 
 A file contains collections of database connection in JSON format. The file is located at `./config/connections.js`. It is advisable to restrict view this file for other user except `root` and `nodejs` user.
 
